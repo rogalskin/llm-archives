@@ -19,3 +19,5 @@ Then type: python get_stories.py
 You should see a file called maryland_matters_posts.json appear. Let's look at it. It contains some details of recent Maryland Matters stories.
 
 Back in the Terminal, type: python entity_extraction.py and watch the output.
+
+### This program did a very good job at identifying all the different places and organizations mentioned in this story, which was rather dense and not that relatable to a lot of people who'd potentially be reading it. The only thing I think that this missed was calling North Providence's building and zoning offives "town's" and not directly identifying it as NP's. This actually gives me a throwback to some of the stories in Maine, it's just too bogged down in language and doesn't provide enough substance for that I think. I think this would be beneficial for my news organization from the perspective of a wholesale avaluation of how biased its coverage is. If we look at people and entities and compare how often different ones are referenced, that can tell us about what we inherently cover more as an organization. 
